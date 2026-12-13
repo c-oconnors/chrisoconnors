@@ -1035,3 +1035,5 @@ body.page-therapists {
 .page-home .exp .process-text strong { color: var(--cream, #F0EDE8); font-weight: 400; }
 .page-home .eyebrow,
 .page-home .process-label { text-transform: none; letter-spacing: 0.02em; font-size: 13px; }
+.page-home .hero-photo { width: 200px; height: 200px; opacity: 1; margin-bottom: 2.25rem; }
+@media (max-width: 480px) { .page-home .hero-photo { width: 160px; height: 160px; } }
