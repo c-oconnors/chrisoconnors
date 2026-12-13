@@ -1033,3 +1033,5 @@ body.page-therapists {
 
 .page-home .exp .process-label { min-width: 96px; }
 .page-home .exp .process-text strong { color: var(--cream, #F0EDE8); font-weight: 400; }
+.page-home .eyebrow,
+.page-home .process-label { text-transform: none; letter-spacing: 0.02em; font-size: 13px; }
