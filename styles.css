@@ -1030,3 +1030,6 @@ body.page-therapists {
   color: rgba(240, 237, 232, 0.35);
   letter-spacing: 0.04em;
 }
+
+.page-home .exp .process-label { min-width: 96px; }
+.page-home .exp .process-text strong { color: var(--cream, #F0EDE8); font-weight: 400; }
