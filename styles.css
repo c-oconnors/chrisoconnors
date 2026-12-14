@@ -1090,3 +1090,5 @@ body.page-home { font-weight: 500; font-size: 16px; line-height: 24px; padding: 
 .page-home .testimonial .attribution strong { font-weight: 700; }
 .page-home .form-status { margin-top: 16px; min-height: 16px; }
 .page-home .footer { padding-top: 32px; gap: 8px; }
+.page-home p a { color: var(--amber); text-decoration: none; border-bottom: 1px solid rgba(184,115,42,0.4); }
+.page-home p a:hover { border-bottom-color: var(--amber); }
