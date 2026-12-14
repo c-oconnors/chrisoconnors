@@ -1037,3 +1037,56 @@ body.page-therapists {
 .page-home .process-label { text-transform: none; letter-spacing: 0.02em; font-size: 13px; }
 .page-home .hero-photo { width: 200px; height: 200px; opacity: 1; margin-bottom: 2.25rem; }
 @media (max-width: 480px) { .page-home .hero-photo { width: 160px; height: 160px; } }
+
+/* ===== Homepage type system: Satoshi, four sizes on a 4px grid (48 / 24 / 16 / 12) ===== */
+body.page-home,
+.page-home input, .page-home textarea, .page-home button, .page-home select {
+  font-family: 'Satoshi', sans-serif;
+}
+body.page-home { font-weight: 500; font-size: 16px; line-height: 24px; padding: 0 32px; }
+.page-home .container { padding: 80px 0 96px; }
+.page-home section, .page-home .hero { margin-bottom: 80px; }
+
+/* 48: name */
+.page-home h1 { font-size: 48px; line-height: 52px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 24px; }
+@media (max-width: 480px) { .page-home h1 { font-size: 40px; line-height: 44px; } }
+
+/* 24: section headlines */
+.page-home h2 { font-size: 24px; line-height: 32px; font-weight: 700; margin-bottom: 16px; }
+
+/* 16: body */
+.page-home p,
+.page-home .proposition,
+.page-home .testimonial .quote,
+.page-home .success-message,
+.page-home input[type="text"], .page-home input[type="email"], .page-home textarea,
+.page-home .submit-btn {
+  font-size: 16px; line-height: 24px; font-weight: 500; letter-spacing: 0;
+}
+.page-home p { margin-bottom: 16px; }
+.page-home .proposition { margin-top: 24px; }
+.page-home .testimonial { padding: 32px 0 8px; margin-top: 24px; }
+.page-home .testimonial .quote { margin-bottom: 24px; }
+.page-home .testimonial-author { gap: 12px; padding-bottom: 24px; }
+.page-home .testimonial-photo { width: 44px; height: 44px; }
+.page-home input[type="text"], .page-home input[type="email"], .page-home textarea { padding: 12px 16px; }
+.page-home .submit-btn { padding: 12px 16px; text-transform: none; margin-top: 8px; font-weight: 700; }
+.page-home #form-wrap { margin-top: 32px; }
+.page-home .form-group { margin-bottom: 20px; }
+
+/* 12: labels and small print */
+.page-home .eyebrow,
+.page-home .process-label,
+.page-home label,
+.page-home .optional-label,
+.page-home .testimonial .attribution,
+.page-home .testimonial .attribution strong,
+.page-home .form-status,
+.page-home .footer a, .page-home .footer p, .page-home .footer span {
+  font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0; text-transform: none;
+}
+.page-home .eyebrow { margin-bottom: 16px; }
+.page-home label { margin-bottom: 8px; }
+.page-home .testimonial .attribution strong { font-weight: 700; }
+.page-home .form-status { margin-top: 16px; min-height: 16px; }
+.page-home .footer { padding-top: 32px; gap: 8px; }
