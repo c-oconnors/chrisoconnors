@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chris O'Connors</title>
+<title>Chris O'Connors | Partnership Marketing</title>
+<link rel="icon" type="image/png" href="images/favicon.png">
 <meta name="description" content="Partnership marketing. I connect brands with the audiences that buy.">
 <meta property="og:title" content="Chris O'Connors">
 <meta property="og:description" content="Partnership marketing. I connect brands with the audiences that buy.">
@@ -41,22 +42,31 @@ src="https://www.facebook.com/tr?id=1942952223035353&ev=PageView&noscript=1"
   <!-- HERO -->
   <div class="hero">
     <img src="images/chris-headshot.webp" alt="Chris O'Connors" class="hero-photo">
-    <p class="eyebrow">Partnership Marketing · California</p>
+    <p class="eyebrow">Partnership Marketing · Sacramento, California</p>
     <h1>Chris<br>O'Connors</h1>
     <div class="animated-rule"></div>
     <p class="proposition">I connect brands with the audiences that buy.</p>
+    <div class="hero-actions">
+      <a class="btn btn-solid" href="chris-oconnors.vcf">Save my contact</a>
+      <a class="btn" href="mailto:chris@chrisoconnors.com">Email me</a>
+    </div>
   </div>
 
   <!-- ABOUT -->
   <section class="fade-in">
     <p class="eyebrow">About</p>
+    <h2>I match brands with creators.</h2>
+    <p>I find creators whose audiences already want what a brand sells. The creator earns. The brand grows. One good match keeps paying off long after the deal is made.</p>
+    <p>If you run a brand, tell me what you sell. If you are a creator, tell me who follows you.</p>
+  </section>
+
+  <!-- BACKGROUND -->
+  <section class="fade-in">
+    <p class="eyebrow">Background</p>
     <h2>Started with websites. Built an agency.</h2>
-    <p>I'm a builder based in Sacramento, California. I started making websites as a freelancer in 2015 and kept a five-star record on Upwork.</p>
-    <p>In 2017 I cofounded an art marketplace that gave part of every sale to charity, and I served as its CTO. I ran design, features, and tech, and I paid the bills by freelancing and working part time.</p>
-    <p>In 2019 I left to run my own agency full time. I built whole platforms for startups and businesses, and I got my clients sales. The work grew from websites into SEO, paid ads, and automation.</p>
+    <p>I started making websites as a freelancer in 2015 and kept a five-star record on Upwork. In 2017 I cofounded an art marketplace that gave part of every sale to charity. I was its CTO.</p>
+    <p>In 2019 I left to run my own agency full time. The work grew from websites into SEO, paid ads, and automation.</p>
     <p>I've worked with small businesses, nonprofits, and politicians, along with a legendary Hollywood character designer and a CNN producer.</p>
-    <p>Early on I cared most about the tech and the cool features. Now I care about what helps brands and creators grow.</p>
-    <p>I match brands with creators whose audiences already want what they sell. The creator earns, the brand grows, and one good match keeps paying off long after the deal is made.</p>
   </section>
 
   <!-- TESTIMONIALS -->
@@ -87,12 +97,12 @@ src="https://www.facebook.com/tr?id=1942952223035353&ev=PageView&noscript=1"
   </section>
 
   <!-- FORM -->
-  <section class="fade-in">
+  <section class="fade-in" id="contact">
     <p class="eyebrow">Get in touch</p>
     <h2>Tell me what you are working on.</h2>
     <p>I will get back to you within one business day.</p>
 
-    <div id="form-wrap">
+    <form id="form-wrap" novalidate onsubmit="event.preventDefault(); submitForm();">
       <div class="form-group">
         <label for="name">Name</label>
         <input type="text" id="name" placeholder="Your name" autocomplete="name">
@@ -105,9 +115,9 @@ src="https://www.facebook.com/tr?id=1942952223035353&ev=PageView&noscript=1"
         <label for="more">Message <span class="optional-label">optional</span></label>
         <textarea id="more" placeholder="What are you working on?"></textarea>
       </div>
-      <button class="submit-btn" id="submit-btn" onclick="submitForm()">Send it</button>
-      <p class="form-status" id="form-status"></p>
-    </div>
+      <button type="submit" class="submit-btn" id="submit-btn">Send it</button>
+      <p class="form-status" id="form-status" role="status"></p>
+    </form>
   </section>
 
   <!-- FOOTER -->

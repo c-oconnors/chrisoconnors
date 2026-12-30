@@ -1093,3 +1093,17 @@ body.page-home { font-weight: 500; font-size: 16px; line-height: 24px; padding: 
 .page-home p a { color: var(--amber); text-decoration: none; border-bottom: 1px solid rgba(184,115,42,0.4); }
 .page-home p a:hover { border-bottom-color: var(--amber); }
 .page-home .footer span { color: rgba(240, 237, 232, 0.3); }
+
+/* Homepage: hero actions and readable contact details */
+.page-home .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.page-home .btn {
+  flex: 1 1 140px; padding: 12px 16px; text-align: center; text-decoration: none;
+  font-size: 16px; line-height: 24px; font-weight: 700;
+  color: var(--amber); border: 1px solid var(--amber); border-radius: 4px;
+}
+.page-home .btn-solid { background: var(--amber); color: #0E0E0E; }
+.page-home .footer a { font-size: 16px; line-height: 24px; padding: 10px 0; color: var(--cream); }
+.page-home .footer { gap: 0; }
+.page-home .footer span { margin-top: 12px; color: var(--muted); }
+.page-home ::placeholder { color: rgba(240, 237, 232, 0.5); }
+.page-home .optional-label { color: var(--muted); }
